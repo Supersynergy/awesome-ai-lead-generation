@@ -113,6 +113,7 @@ Lead generation is being transformed by AI. This list covers everything from AI-
 *AI layers on top of CRMs that automate data entry, surface insights, and predict outcomes.*
 
 - [HubSpot AI](https://www.hubspot.com/artificial-intelligence) - Built-in AI for content generation, lead scoring, forecasting, and chatbots. `SaaS` `Freemium`
+- [Lead Scorer MCP](https://lead-scorer.com/mcp-server) - Lets sales teams use their AI assistant to qualify accounts by product fit and review opportunities in their CRM. `SaaS` `Freemium`
 - [Salesforce Einstein](https://www.salesforce.com/einstein/) - AI layer for Salesforce. Predictive scoring, opportunity insights, automated data capture. `SaaS` `Paid`
 - [Clari](https://www.clari.com/) - Revenue intelligence platform. AI-powered forecasting and pipeline inspection. `SaaS` `Paid`
 - [Gong](https://www.gong.io/) - Revenue intelligence from call recordings. AI analyzes conversations for deal risks and coaching. `SaaS` `Paid`
