@@ -170,6 +170,7 @@ Lead generation is being transformed by AI. This list covers everything from AI-
 - [Lead411](https://www.lead411.com/) - Growth intent data + verified contacts. Trigger-based prospecting. `SaaS` `Paid`
 - [UpLead](https://www.uplead.com/) - 155M+ contacts with 95% data accuracy guarantee. Real-time email verification. `SaaS` `Paid`
 - [Seamless.AI](https://seamless.ai/) - AI-powered search engine for B2B contacts. Real-time data verification. `SaaS` `Freemium`
+- [Leadsets](https://www.leadsets.ai/) - B2B people and company data for AI agents over a REST API and remote MCP server: search people and companies, enrich records and verify work emails. Free plan, paid from $29/mo. `API` `MCP` `Freemium`
 
 ## Workflow Automation
 
