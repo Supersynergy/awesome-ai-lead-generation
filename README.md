@@ -55,17 +55,17 @@ Lead generation is being transformed by AI. This list covers everything from AI-
 ## Lead Enrichment & Verification
 
 *AI tools that enrich raw leads with company data, technographics, and contact verification.*
-
+- [Apollo.io](https://www.apollo.io/) - Sales intelligence with 275M+ contacts. AI-powered enrichment, scoring, and sequencing. `SaaS` `Freemium`
 - [Clay](https://www.clay.com/) - AI-powered data enrichment platform. Waterfall enrichment across 100+ data providers. Finds emails, phones, tech stacks. `SaaS` `Paid`
 - [Clearbit](https://clearbit.com/) - Real-time company and contact enrichment API. Firmographics, technographics, intent. Now part of HubSpot. `API` `Freemium`
-- [Apollo.io](https://www.apollo.io/) - Sales intelligence with 275M+ contacts. AI-powered enrichment, scoring, and sequencing. `SaaS` `Freemium`
-- [Lusha](https://www.lusha.com/) - B2B contact and company data platform with browser extension. GDPR-compliant. `SaaS` `Freemium`
-- [FullEnrich](https://www.fullenrich.com/) - Waterfall enrichment aggregating 15+ providers. "The Clay for enrichment." `SaaS` `Paid`
 - [Dropcontact](https://www.dropcontact.com/) - GDPR-compliant email finder and enrichment. No database — enriches in real-time. `SaaS` `Paid`
-- [Snov.io](https://snov.io/) - Email finder, verifier, and drip campaign tool. Chrome extension for LinkedIn. `SaaS` `Freemium`
+- [FullEnrich](https://www.fullenrich.com/) - Waterfall enrichment aggregating 15+ providers. "The Clay for enrichment." `SaaS` `Paid`
+- [Graviola](https://graviola.dev/product) - MCP server and REST API for professional people search and available business contact data. `MCP` `API` `Freemium`
 - [Hunter.io](https://hunter.io/) - Domain search and email verification. Find anyone's email from their company domain. `API` `Freemium`
-- [Proxycurl](https://nubela.co/proxycurl/) - LinkedIn data API. Pull structured profiles, companies, and job postings. `API` `Paid`
+- [Lusha](https://www.lusha.com/) - B2B contact and company data platform with browser extension. GDPR-compliant. `SaaS` `Freemium`
 - [People Data Labs](https://www.peopledatalabs.com/) - Developer-first person and company data API. 3B+ records. `API` `Paid`
+- [Proxycurl](https://nubela.co/proxycurl/) - LinkedIn data API. Pull structured profiles, companies, and job postings. `API` `Paid`
+- [Snov.io](https://snov.io/) - Email finder, verifier, and drip campaign tool. Chrome extension for LinkedIn. `SaaS` `Freemium`
 
 ## AI Sales Agents & Outreach
 
