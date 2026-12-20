@@ -137,6 +137,7 @@ Lead generation is being transformed by AI. This list covers everything from AI-
 
 *AI tools for LinkedIn prospecting, content, and relationship building.*
 
+- [LinkedCamp](https://www.linkedcamp.com/) - LinkedIn and email outreach from your AI assistant, with a hosted remote MCP server and REST API for campaigns, sequences, leads and the unified inbox. `SaaS` `Paid`
 - [LinkedIn Sales Navigator](https://business.linkedin.com/sales-solutions) - Advanced lead and company search with AI-recommended leads and InMail. `SaaS` `Paid`
 - [Expandi](https://expandi.io/) - LinkedIn automation. Safe cloud-based outreach with personalization and smart sequences. `SaaS` `Paid`
 - [Dripify](https://dripify.io/) - LinkedIn automation with sales funnel builder. Drip campaigns, auto-connect, auto-endorse. `SaaS` `Paid`
