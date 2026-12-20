@@ -182,6 +182,7 @@ Lead generation is being transformed by AI. This list covers everything from AI-
 - [Temporal](https://github.com/temporalio/temporal) - Open-source workflow orchestration. Build reliable, long-running lead gen pipelines. `Go` `Free`
 - [Windmill](https://github.com/windmill-labs/windmill) - Open-source workflow engine. Scripts in Python/TypeScript/Go with UI builder. `Rust/TypeScript` `Free`
 - [Pipedream](https://pipedream.com/) - Developer-first automation. Run Node.js/Python code triggered by any event. `SaaS` `Freemium`
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Analytics & Attribution
 
