@@ -73,6 +73,7 @@ Lead generation is being transformed by AI. This list covers everything from AI-
 
 - [11x.ai](https://www.11x.ai/) - AI SDR "Alice" that autonomously prospects, writes personalized emails, and books meetings. `SaaS` `Paid`
 - [Artisan AI](https://www.artisan.co/) - AI sales agent "Ava" that handles end-to-end outbound: research, personalization, sending, follow-ups. `SaaS` `Paid`
+- [Autotouch AI](https://www.autotouch.ai/) - AI-first B2B sales engagement platform with Research Tables, 5-provider verified email and mobile waterfall enrichment, multichannel sequences (email, LinkedIn, 6-line parallel dialer), 2-way Attio/HubSpot sync, and hosted MCP server. `SaaS` `Freemium`
 - [Regie.ai](https://www.regie.ai/) - AI-powered sales engagement. Auto-generates personalized sequences using prospect research. `SaaS` `Paid`
 - [Lavender](https://www.lavender.ai/) - AI email coaching. Scores emails in real-time, suggests improvements, learns your voice. `SaaS` `Freemium`
 - [Instantly.ai](https://instantly.ai/) - Cold email at scale. Unlimited email accounts, warmup, AI personalization. `SaaS` `Paid`
