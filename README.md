@@ -41,6 +41,7 @@ Lead generation is being transformed by AI. This list covers everything from AI-
 *Tools that use AI to extract structured lead data from the web.*
 
 - [Crawl4AI](https://github.com/unclecode/crawl4ai) - Open-source AI-powered web scraper optimized for LLM extraction. Produces clean Markdown with contact info. `Python` `Free`
+- [DafTipul Shopify & WooCommerce Store Leads](https://apify.com/daftipul_studio/shopify-woocommerce-store-leads-live) - Builds lists of live Shopify and WooCommerce stores with public business contacts, detected apps and catalog information for AI prospecting workflows, via API or MCP. `Apify/MCP` `Paid`
 - [Spider](https://github.com/spider-rs/spider) - Blazing fast web crawler in Rust (11MB RAM). Structured JSONL output with links and metadata. `Rust` `Free`
 - [Crawlee](https://github.com/apify/crawlee) - Web scraping and browser automation library with anti-blocking, proxy rotation, and auto-retry. `TypeScript` `Free`
 - [Stagehand](https://github.com/browserbase/stagehand) - AI browser automation framework. Control browsers with natural language for dynamic lead extraction. `TypeScript` `Free`
